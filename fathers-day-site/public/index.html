@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anumod Kumar V — A Father's Day Tribute</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Brass pillar accent, fixed left, echoes the photograph ===== -->
+  <div class="pillar-rail" aria-hidden="true"></div>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Father's Day · A Tribute</p>
+      <h1 class="hero-name">Anumod Kumar <span class="initial">V.</span></h1>
+      <p class="hero-sub">my father, my first home</p>
+
+      <div class="hero-photo-frame">
+        <img src="images/father.png" alt="Anumod Kumar V sitting on the steps of a traditional Kerala home" class="hero-photo" />
+        <div class="frame-notch" aria-hidden="true"></div>
+      </div>
+
+      <p class="hero-caption">Wherever he sits becomes the center of the room.</p>
+    </div>
+    <div class="hero-divider" aria-hidden="true">
+      <span></span><span class="dot"></span><span></span>
+    </div>
+  </header>
+
+  <!-- ===== LETTER ===== -->
+  <section class="letter" id="letter">
+    <p class="section-eyebrow">01 — A Letter</p>
+    <h2 class="letter-title">Dear Achan,</h2>
+    <div class="letter-body">
+      <p>Some men build houses. You built the people inside one. Every wall in our home learned its steadiness from watching you — quiet, unmoving, always there before anyone noticed they needed you to be.</p>
+      <p>You never asked to be thanked for the long days, the sacrifices we didn't see, the worry you carried so we wouldn't have to. So today, we're saying it anyway — out loud, in writing, for everyone to see.</p>
+      <p>Happy Father's Day. We love you more than these words know how to hold.</p>
+    </div>
+    <p class="letter-sign">— With all my heart</p>
+  </section>
+
+  <!-- ===== GUESTBOOK / WHY I LOVE MY DAD WALL ===== -->
+  <section class="wall" id="wall">
+    <p class="section-eyebrow">02 — The Wall</p>
+    <h2 class="wall-title">Why We Love Him</h2>
+    <p class="wall-sub">Add a reason. It stays here, on this page, for him to read whenever he likes.</p>
+
+    <form id="reason-form" class="reason-form">
+      <div class="field-row">
+        <label for="author">Your name</label>
+        <input type="text" id="author" name="author" placeholder="e.g. Neethumol" maxlength="40" required />
+      </div>
+      <div class="field-row">
+        <label for="reason">Your reason</label>
+        <textarea id="reason" name="reason" rows="3" placeholder="One thing you love about him..." maxlength="280" required></textarea>
+      </div>
+      <button type="submit" class="submit-btn">
+        <span>Add to the wall</span>
+      </button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+
+    <div class="wall-meta">
+      <span id="reason-count">0</span> reasons and counting
+    </div>
+
+    <div class="reasons-grid" id="reasons-grid">
+      <!-- cards injected here -->
+    </div>
+
+    <div class="empty-state" id="empty-state">
+      <p>The wall is quiet right now. Be the first to leave a reason.</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-pillar" aria-hidden="true"></div>
+    <p class="footer-line">For Achan — today and always.</p>
+    <p class="footer-credit">Made by <strong>Neethumol</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
